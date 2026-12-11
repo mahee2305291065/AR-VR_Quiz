@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Content/Maps/sector-01-intake-ring.unity
+    guid: 91d638187bdd8774b8dfbc8a95f4bbba
+  - enabled: 1
+    path: Assets/Content/Maps/sector-02-transfer-bus.unity
+    guid: 06a4dacfbd2924a4a8cf86a70793e0f1
+  - enabled: 1
+    path: Assets/Content/Maps/sector-03-uplink-core.unity
+    guid: 69638d07e3ff6ec40a1041b2f66f0141
+  m_configObjects: {}
